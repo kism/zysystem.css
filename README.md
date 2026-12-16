@@ -33,4 +33,4 @@ curl -LsS https://github.com/kism/zysystem.css/releases/download/main/grab.sh | 
 
 ```bash
 nvm use 22
-npm install
+pnpm install

@@ -1,7 +1,7 @@
 {
   "name": "zy.css",
   "version": "1.0.0",
-  "packageManager": "bun@1.4.0",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "lint": "stylelint 'static/*.css'"
   },
@@ -17,7 +17,7 @@
   "homepage": "https://github.com/kism/zy.css#readme",
   "description": "",
   "devDependencies": {
-    "stylelint": "^16.6.1",
-    "stylelint-config-standard": "^36.0.0"
+    "stylelint": "^16.26.1",
+    "stylelint-config-standard": "^36.0.1"
   }
 }
